@@ -8,8 +8,10 @@
   <link href="css/style.css" rel="stylesheet">
 </head>
 <body>
+  <a class="visually-hidden-focusable" href="#main">Перейти к содержимому</a>
+
   <header>
-    <nav class="navbar navbar-expand-md bg-body-tertiary">
+    <nav class="navbar navbar-expand-md bg-body-tertiary" aria-label="Основное меню">
       <div class="container">
         <a class="navbar-brand" href="index.html">Столик</a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Меню">
@@ -17,23 +19,23 @@
         </button>
         <div class="collapse navbar-collapse" id="navbarNav">
           <ul class="navbar-nav me-auto">
-            <li class="nav-item"><a class="nav-link active" href="index.html">Рестораны</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Рестораны</a></li>
             <li class="nav-item"><a class="nav-link" href="bookings.html">Мои брони</a></li>
             <li class="nav-item"><a class="nav-link" href="profile.html">Личный кабинет</a></li>
           </ul>
-          <a class="btn btn-outline-secondary" href="login.html" id="logout">Выйти</a>
+          <a class="btn btn-outline-dark" href="login.html" id="logout">Выйти</a>
         </div>
       </div>
     </nav>
   </header>
 
-  <main class="container my-4">
+  <main class="container my-4" id="main">
     <h1 class="mb-4">Рестораны</h1>
 
     <div class="row">
-      <aside class="col-md-4 col-lg-3 mb-4">
+      <aside class="col-md-4 col-lg-3 mb-4" aria-labelledby="filtersTitle">
         <form class="card card-body" id="filters">
-          <h2 class="h5">Фильтры</h2>
+          <h2 class="h5" id="filtersTitle">Фильтры</h2>
 
           <div class="mb-3">
             <label for="search" class="form-label">Название</label>
@@ -74,7 +76,7 @@
       </aside>
 
       <div class="col-md-8 col-lg-9">
-        <div class="row" id="restaurants"></div>
+        <div class="row" id="restaurants" aria-live="polite"></div>
       </div>
     </div>
   </main>

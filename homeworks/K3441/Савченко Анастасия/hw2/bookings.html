@@ -8,8 +8,10 @@
   <link href="css/style.css" rel="stylesheet">
 </head>
 <body>
+  <a class="visually-hidden-focusable" href="#main">Перейти к содержимому</a>
+
   <header>
-    <nav class="navbar navbar-expand-md bg-body-tertiary">
+    <nav class="navbar navbar-expand-md bg-body-tertiary" aria-label="Основное меню">
       <div class="container">
         <a class="navbar-brand" href="index.html">Столик</a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Меню">
@@ -18,32 +20,33 @@
         <div class="collapse navbar-collapse" id="navbarNav">
           <ul class="navbar-nav me-auto">
             <li class="nav-item"><a class="nav-link" href="index.html">Рестораны</a></li>
-            <li class="nav-item"><a class="nav-link active" href="bookings.html">Мои брони</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="bookings.html">Мои брони</a></li>
             <li class="nav-item"><a class="nav-link" href="profile.html">Личный кабинет</a></li>
           </ul>
-          <a class="btn btn-outline-secondary" href="login.html" id="logout">Выйти</a>
+          <a class="btn btn-outline-dark" href="login.html" id="logout">Выйти</a>
         </div>
       </div>
     </nav>
   </header>
 
-  <main class="container my-4">
+  <main class="container my-4" id="main">
     <h1 class="mb-4">История бронирований</h1>
 
     <div class="table-responsive">
       <table class="table align-middle">
+        <caption class="visually-hidden">Мои бронирования</caption>
         <thead>
           <tr>
-            <th>Ресторан</th>
-            <th>Дата</th>
-            <th>Время</th>
-            <th>Гостей</th>
-            <th>Столик</th>
-            <th>Статус</th>
-            <th></th>
+            <th scope="col">Ресторан</th>
+            <th scope="col">Дата</th>
+            <th scope="col">Время</th>
+            <th scope="col">Гостей</th>
+            <th scope="col">Столик</th>
+            <th scope="col">Статус</th>
+            <th scope="col"><span class="visually-hidden">Действия</span></th>
           </tr>
         </thead>
-        <tbody id="bookings">
+        <tbody id="bookings" aria-live="polite">
         </tbody>
       </table>
     </div>

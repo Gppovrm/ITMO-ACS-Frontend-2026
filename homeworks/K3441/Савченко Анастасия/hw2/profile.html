@@ -8,8 +8,10 @@
   <link href="css/style.css" rel="stylesheet">
 </head>
 <body>
+  <a class="visually-hidden-focusable" href="#main">Перейти к содержимому</a>
+
   <header>
-    <nav class="navbar navbar-expand-md bg-body-tertiary">
+    <nav class="navbar navbar-expand-md bg-body-tertiary" aria-label="Основное меню">
       <div class="container">
         <a class="navbar-brand" href="index.html">Столик</a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Меню">
@@ -19,15 +21,15 @@
           <ul class="navbar-nav me-auto">
             <li class="nav-item"><a class="nav-link" href="index.html">Рестораны</a></li>
             <li class="nav-item"><a class="nav-link" href="bookings.html">Мои брони</a></li>
-            <li class="nav-item"><a class="nav-link active" href="profile.html">Личный кабинет</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="profile.html">Личный кабинет</a></li>
           </ul>
-          <a class="btn btn-outline-secondary" href="login.html" id="logout">Выйти</a>
+          <a class="btn btn-outline-dark" href="login.html" id="logout">Выйти</a>
         </div>
       </div>
     </nav>
   </header>
 
-  <main class="container my-4">
+  <main class="container my-4" id="main">
     <h1 class="mb-4">Личный кабинет</h1>
 
     <div class="row">
@@ -44,7 +46,7 @@
 
       <div class="col-md-6 col-lg-8">
         <h2 class="h4">Ближайшие брони</h2>
-        <ul class="list-group mb-3" id="bookings"></ul>
+        <ul class="list-group mb-3" id="bookings" aria-live="polite"></ul>
         <a href="bookings.html" class="btn btn-primary">Все брони</a>
       </div>
     </div>
@@ -60,15 +62,15 @@
         <div class="modal-body">
           <div class="mb-3">
             <label for="name" class="form-label">Имя</label>
-            <input type="text" class="form-control" id="name" name="name" required>
+            <input type="text" class="form-control" id="name" name="name" autocomplete="name" required>
           </div>
           <div class="mb-3">
             <label for="email" class="form-label">Email</label>
-            <input type="email" class="form-control" id="email" name="email" required>
+            <input type="email" class="form-control" id="email" name="email" autocomplete="email" required>
           </div>
           <div>
             <label for="phone" class="form-label">Телефон</label>
-            <input type="tel" class="form-control" id="phone" name="phone_num" required>
+            <input type="tel" class="form-control" id="phone" name="phone_num" autocomplete="tel" required>
           </div>
         </div>
         <div class="modal-footer">

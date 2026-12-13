@@ -8,38 +8,40 @@
   <link href="css/style.css" rel="stylesheet">
 </head>
 <body>
+  <a class="visually-hidden-focusable" href="#main">Перейти к содержимому</a>
+
   <header>
-    <nav class="navbar bg-body-tertiary">
+    <nav class="navbar bg-body-tertiary" aria-label="Основное меню">
       <div class="container">
         <a class="navbar-brand" href="index.html">Столик</a>
       </div>
     </nav>
   </header>
 
-  <main class="container my-5">
+  <main class="container my-5" id="main">
     <form class="auth-form mx-auto" id="authForm">
       <h1 class="h3 mb-3">Регистрация</h1>
 
-      <div class="alert alert-danger d-none" id="error"></div>
+      <div class="alert alert-danger d-none" id="error" role="alert"></div>
 
       <div class="mb-3">
         <label for="name" class="form-label">Имя</label>
-        <input type="text" class="form-control" id="name" name="name" required>
+        <input type="text" class="form-control" id="name" name="name" autocomplete="name" required>
       </div>
 
       <div class="mb-3">
         <label for="email" class="form-label">Email</label>
-        <input type="email" class="form-control" id="email" name="email" required>
+        <input type="email" class="form-control" id="email" name="email" autocomplete="email" required>
       </div>
 
       <div class="mb-3">
         <label for="phone" class="form-label">Телефон</label>
-        <input type="tel" class="form-control" id="phone" name="phone_num" required>
+        <input type="tel" class="form-control" id="phone" name="phone_num" autocomplete="tel" required>
       </div>
 
       <div class="mb-3">
         <label for="password" class="form-label">Пароль</label>
-        <input type="password" class="form-control" id="password" name="password" minlength="4" required>
+        <input type="password" class="form-control" id="password" name="password" minlength="4" autocomplete="new-password" required>
       </div>
 
       <button type="submit" class="btn btn-primary w-100">Зарегистрироваться</button>
