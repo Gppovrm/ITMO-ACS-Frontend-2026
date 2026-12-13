@@ -2,12 +2,12 @@ function getRestaurantCard({ id, name, city, address, cuisine, price }) {
   return `
     <div class="col-sm-6 col-xl-4 mb-4">
       <div class="card h-100">
-        <img src="img/placeholder.svg" class="card-img-top restaurant-card__photo" alt="${name}">
+        <img src="img/placeholder.svg" class="card-img-top restaurant-card__photo" alt="">
         <div class="card-body">
           <h2 class="h5 card-title">${name}</h2>
           <p class="card-text text-secondary">${city}, ${address}</p>
-          <p class="card-text">${cuisine} кухня <span class="restaurant-card__price">${price}</span></p>
-          <a href="restaurant.html?id=${id}" class="btn btn-outline-primary">Подробнее</a>
+          <p class="card-text">${cuisine} кухня ${getPrice(price)}</p>
+          <a href="restaurant.html?id=${id}" class="btn btn-outline-primary">Подробнее<span class="visually-hidden"> о ресторане ${name}</span></a>
         </div>
       </div>
     </div>

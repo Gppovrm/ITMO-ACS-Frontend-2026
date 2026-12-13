@@ -2,7 +2,7 @@ let selectedBookingId = null
 
 function getBookingRow({ id, restaurant, table, reservation_date, reservation_start, reservation_end, guest_count, status }) {
   const canCancel = status !== 'cancelled' && reservation_date >= getToday()
-  const cancelButton = canCancel ? `<button type="button" class="btn btn-sm btn-outline-danger" data-bs-toggle="modal" data-bs-target="#cancelModal" data-id="${id}">Отменить</button>` : ''
+  const cancelButton = canCancel ? `<button type="button" class="btn btn-sm btn-outline-danger" data-bs-toggle="modal" data-bs-target="#cancelModal" data-id="${id}" aria-label="Отменить бронь: ${restaurant.name}, ${formatDate(reservation_date)}">Отменить</button>` : ''
 
   return `
     <tr>

@@ -32,7 +32,7 @@ async function loadRestaurant() {
   document.title = name
   document.querySelector('#name').textContent = name
   document.querySelector('#address').textContent = `${city}, ${address}`
-  document.querySelector('#info').innerHTML = `${cuisine} кухня <span class="restaurant-card__price">${price}</span>, рейтинг ${rating}`
+  document.querySelector('#info').innerHTML = `${cuisine} кухня ${getPrice(price)}, рейтинг ${rating}`
   document.querySelector('#description').textContent = description
   document.querySelector('#hours').textContent = `Работаем с ${opening_time} до ${closing_time}`
   document.querySelector('#menu').innerHTML = menu.map(getMenuRow).join('')

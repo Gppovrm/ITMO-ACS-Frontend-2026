@@ -1,5 +1,11 @@
 const API_URL = 'http://localhost:3000'
 
+const prices = {
+  '₽': 'недорого',
+  '₽₽': 'средние цены',
+  '₽₽₽': 'дорого'
+}
+
 const statuses = {
   pending: { text: 'ожидает', color: 'text-bg-warning' },
   confirmed: { text: 'подтверждена', color: 'text-bg-success' },
@@ -57,6 +63,10 @@ function getToday() {
 
 function formatDate(date) {
   return new Date(date).toLocaleDateString('ru-RU')
+}
+
+function getPrice(price) {
+  return `<span class="restaurant-card__price" aria-hidden="true">${price}</span><span class="visually-hidden">${prices[price]}</span>`
 }
 
 function getStatusBadge(status) {
