@@ -26,7 +26,8 @@ function saveAuth({ accessToken, user }) {
 }
 
 function logout() {
-  localStorage.clear()
+  localStorage.removeItem('accessToken')
+  localStorage.removeItem('user')
   window.location.href = 'login.html'
 }
 
