@@ -73,6 +73,14 @@ body {
   color: var(--muted-color) !important;
 }
 
+.icon {
+  width: 1.2em;
+  height: 1.2em;
+  vertical-align: -0.2em;
+  stroke: currentColor;
+  fill: none;
+}
+
 .restaurant-card__photo {
   height: 180px;
   object-fit: cover;
