@@ -13,7 +13,8 @@ function updateThemeButton() {
   const button = document.querySelector('#themeToggle')
   const isDark = document.documentElement.dataset.theme === 'dark'
 
-  button.textContent = isDark ? 'Светлая тема' : 'Тёмная тема'
+  button.querySelector('span').textContent = isDark ? 'Светлая тема' : 'Тёмная тема'
+  button.querySelector('use').setAttribute('href', isDark ? 'img/sprite.svg#sun' : 'img/sprite.svg#moon')
   button.setAttribute('aria-pressed', isDark)
 }
 

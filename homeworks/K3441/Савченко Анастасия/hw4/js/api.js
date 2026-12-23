@@ -66,6 +66,10 @@ function formatDate(date) {
   return new Date(date).toLocaleDateString('ru-RU')
 }
 
+function getIcon(name) {
+  return `<svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#${name}"></use></svg>`
+}
+
 function getPrice(price) {
   return `<span class="restaurant-card__price" aria-hidden="true">${price}</span><span class="visually-hidden">${prices[price]}</span>`
 }
@@ -79,7 +83,8 @@ function initNavbar() {
   const button = document.querySelector('#logout')
 
   if (!getToken()) {
-    button.textContent = 'Войти'
+    button.querySelector('span').textContent = 'Войти'
+    button.querySelector('use').setAttribute('href', 'img/sprite.svg#login')
     return
   }
 

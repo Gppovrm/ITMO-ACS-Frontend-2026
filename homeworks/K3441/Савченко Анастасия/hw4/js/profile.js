@@ -1,7 +1,7 @@
 function getBookingItem({ restaurant, restaurantId, reservation_date, reservation_start, reservation_end, guest_count, status }) {
   return `
     <li class="list-group-item">
-      <a href="restaurant.html?id=${restaurantId}">${restaurant.name}</a>, ${formatDate(reservation_date)}, ${reservation_start}-${reservation_end}, гостей: ${guest_count}
+      ${getIcon('calendar')} <a href="restaurant.html?id=${restaurantId}">${restaurant.name}</a>, ${formatDate(reservation_date)}, ${reservation_start}-${reservation_end}, гостей: ${guest_count}
       ${getStatusBadge(status)}
     </li>
   `

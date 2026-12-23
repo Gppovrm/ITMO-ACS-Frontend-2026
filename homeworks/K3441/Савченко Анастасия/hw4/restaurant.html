@@ -24,8 +24,8 @@
             <li class="nav-item"><a class="nav-link" href="bookings.html">Мои брони</a></li>
             <li class="nav-item"><a class="nav-link" href="profile.html">Личный кабинет</a></li>
           </ul>
-          <button class="btn btn-outline-dark me-2" type="button" id="themeToggle">Тёмная тема</button>
-          <a class="btn btn-outline-dark" href="login.html" id="logout">Выйти</a>
+          <button class="btn btn-outline-dark me-2" type="button" id="themeToggle"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#moon"></use></svg> <span>Тёмная тема</span></button>
+          <a class="btn btn-outline-dark" href="login.html" id="logout"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#logout"></use></svg> <span>Выйти</span></a>
         </div>
       </div>
     </nav>
@@ -37,7 +37,7 @@
     <div class="row mt-3">
       <div class="col-lg-8">
         <h1 id="name"></h1>
-        <p class="text-secondary" id="address"></p>
+        <p class="text-secondary"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#location"></use></svg> <span id="address"></span></p>
         <p id="info"></p>
         <p id="description"></p>
 
@@ -79,7 +79,7 @@
         <div class="card">
           <div class="card-body">
             <h2 class="h5 card-title">Бронирование</h2>
-            <p class="card-text" id="hours"></p>
+            <p class="card-text"><svg class="icon" aria-hidden="true" focusable="false"><use href="img/sprite.svg#clock"></use></svg> <span id="hours"></span></p>
             <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#bookingModal" data-auth>Забронировать столик</button>
           </div>
         </div>
